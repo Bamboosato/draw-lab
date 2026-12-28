@@ -29,5 +29,13 @@
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-router-dom": "^7.18.4"
+  },
+  "overrides": {
+    "workbox-build@7.4.1": {
+      "glob": {
+        ".": "14.0.9",
+        "minimatch": "11.0.13"
+      }
+    }
   }
 }
